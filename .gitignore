@@ -1,5 +1,6 @@
 # Prerequisites
 *.d
+*.md
 
 # Object files
 *.o
@@ -35,6 +36,8 @@
 *.i*86
 *.x86_64
 *.hex
+build/
+bin/
 
 # Debug files
 *.dSYM/
@@ -53,3 +56,7 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# system files
+.DS_Store
+Thumbs.db
